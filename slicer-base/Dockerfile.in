@@ -2,8 +2,8 @@ FROM slicer/buildenv-qt5-almalinux8-gcc14:latest
 
 LABEL maintainer="3D Slicer Community <slicer-devel@bwh.harvard.edu>"
 
-# Slicer main 2026-12-04
-ENV SLICER_VERSION 1920e117d6
+# Slicer main 2026-12-06
+ENV SLICER_VERSION 2ec49886a6
 
 RUN \
   #
